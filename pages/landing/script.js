@@ -30,7 +30,6 @@ function closeAll() {
     arrowCompany.src = '../../assets/images/icon-arrow-down.svg';
 };
 
-const navigation = document.querySelector('.navigation');
 document.addEventListener('click', (event) => {
     if (!event.target.closest('.navigation')) {
         closeAll();
