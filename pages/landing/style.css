@@ -350,7 +350,7 @@ h1 {
 }
 
 .arrow {
-    transition: filter 0.3 ease;
+    transition: filter 0.3s ease;
 }
 
 .header-nav:hover .arrow {

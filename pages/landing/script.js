@@ -40,7 +40,7 @@ const menuButton = document.querySelector('.menu');
 const mobileMenu = document.querySelector('.mobile-menu');
 const overlay = document.querySelector('.overlay');
 
-menuButton.addEventListener('click', (event) => {
+menuButton.addEventListener('click', () => {
     mobileMenu.classList.add('open');
     overlay.classList.add('open');
 });
