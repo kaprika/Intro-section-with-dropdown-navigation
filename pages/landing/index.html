@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="../../assets/icons/favicon-32x32.png" type="image/png">
+    <title>Intro section with dropdown navigation</title>
+</head>
+
+<body>
+    <div class="overlay"></div>
+    <header class="header container">
+        <div class="wrapper header__wrapper">
+            <div>
+                <img src="../../assets/images/logo.svg" alt="logo" class="logo">
+            </div>
+
+            <nav class="header__navigation">
+                <ul class="navigation">
+                    <li><button class="header-item header-nav features-btn">Features<img
+                                src="../../assets/images/icon-arrow-down.svg" alt="arrow down" class="arrow"></button>
+                        <ul class="features-menu">
+                            <li class="header-item"><img src="../../assets/images/icon-todo.svg" alt="ToDo icon">Todo List</li>
+                            <li class="header-item"><img src="../../assets/images/icon-calendar.svg" alt="calendar">Calendar</li>
+                            <li class="header-item"><img src="../../assets/images/icon-reminders.svg" alt="reminders">Reminders</li>
+                            <li class="header-item"><img src="../../assets/images/icon-planning.svg" alt="planning">Planning</li>
+                        </ul>
+                    </li>
+                    <li><button class="header-item header-nav company-btn">Company <img
+                                src="../../assets/images/icon-arrow-down.svg" alt="arrow down" class="arrow"></button>
+                        <ul class="company-menu">
+                            <li class="header-item">History</li>
+                            <li class="header-item">Our Team</li>
+                            <li class="header-item">Blog</li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="header-item nav-link">Careers</a></li>
+                    <li><a href="#" class="header-item nav-link">About</a></li>
+                </ul>
+            </nav>
+            <div class="auth">
+                <button class="header-item button-login">Login</button>
+                <button class="header-item button-register">Register</button>
+            </div>
+            <div class="menu">
+                <img src="../../assets/images/icon-menu.svg" alt="menu" class="menu__img">
+            </div>
+
+            <aside class="mobile-menu">
+                <div class="mobile-menu__header">
+                    <img src="../../assets/images/icon-close-menu.svg" alt="close menu" class="close-menu">
+                </div>
+                <nav>
+                    <ul class="mobile-navigation">
+                        <li>
+                            <button class="header-item header-nav mobile-navigation__features-btn">Features <img
+                                    src="../../assets/images/icon-arrow-down.svg" alt="arrow down" class="arrow"></button>
+                            <ul class="mobile-features-menu">
+                                <li class="header-item"><img src="../../assets/images/icon-todo.svg" alt="ToDo icon">Todo List</li>
+                                <li class="header-item"><img src="../../assets/images/icon-calendar.svg" alt="calendar">Calendar</li>
+                                <li class="header-item"><img src="../../assets/images/icon-reminders.svg" alt="reminders">Reminders</li>
+                                <li class="header-item"><img src="../../assets/images/icon-planning.svg" alt="planning">Planning</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <button class="header-item header-nav mobile-navigation__company-btn">Company <img
+                                    src="../../assets/images/icon-arrow-down.svg" alt="arrow down" class="arrow"></button>
+                            <ul class="mobile-company-menu">
+                                <li class="header-item">History</li>
+                                <li class="header-item">Our Team</li>
+                                <li class="header-item">Blog</li>
+                            </ul>
+                        </li>
+                        <li class="header-item"><a href="#" class="nav-link">Careers</a></li>
+                        <li class="header-item"><a href="#" class="nav-link">About</a></li>
+                    </ul>
+                </nav>
+
+                <div class="mobile-auth">
+                    <button class="header-item button-login">Login</button>
+                    <button class="header-item button-register">Register</button>
+                </div>
+            </aside>
+        </div>
+
+    </header>
+    <main class="main container">
+        <div class="wrapper main-content main__wrapper">
+            <div class="main__content">
+                <div class="main-text">
+                    <h1>Make<br> remote work</h1>
+                    <p class="main__phrase">Get your team in sync, no matter your location. Streamline processses,
+                        create team rituals, and watch
+                        productivity soar.</p>
+                    <button class="main-button">Learn more</button>
+                </div>
+                <div class="client-icons">
+                    <img src="../../assets/images/client-databiz.svg" alt="databiz">
+                    <img src="../../assets/images/client-audiophile.svg" alt="audiophile">
+                    <img src="../../assets/images/client-meet.svg" alt="meet">
+                    <img src="../../assets/images/client-maker.svg" alt="maker">
+                </div>
+            </div>
+
+            <div>
+                <picture>
+                    <source media="(max-width: 78.125rem)" srcset="../../assets/images/image-hero-mobile.png">
+                    <img src="../../assets/images/image-hero-desktop.png" alt="image hero" class="main-img">
+                </picture>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
